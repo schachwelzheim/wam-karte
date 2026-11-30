@@ -1,0 +1,13 @@
+name: Keepalive Workflow
+on:
+  schedule:
+    - cron: '0 0 1 * *'
+  workflow_dispatch:
+
+jobs:
+  keepalive:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: gautamkrishnar/keepalive-workflow@v2
